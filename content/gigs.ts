@@ -13,16 +13,10 @@ export type PastEvent = {
   secondary?: GigLink[];
 };
 
-export const upcoming: UpcomingEvent[] = [
-  {
-    start: "2026-11-29T11:00+00:00",
-    end: "2026-11-29T12:00+00:00",
-    title: "NOT BAD FOR A GIRL takeover",
-    venue: "Voices Radio, London",
-  },
-];
+export const upcoming: UpcomingEvent[] = [];
 
 export const previous: PastEvent[] = [
+  { month: "2026-11", title: "NOT BAD FOR A GIRL takeover", venue: "Voices Radio, London", primary: { platform: "youtube", href: "https://www.youtube.com/watch?v=KTjGOJFP8yM" }, secondary: [{ platform: "soundcloud", href: "https://soundcloud.com/voicesradio_ldn/not-bad-for-a-girl-takeover-w" }] },
   { month: "2026-11", title: "Johnny Fiore powered by E1", venue: "Bloop London Radio, London", primary: { platform: "youtube", href: "https://www.youtube.com/watch?v=p2NcihGbwII" }, secondary: [{ platform: "bloop", href: "https://blooplondon.com/show/johnny-fiore-powered-by-e1-w-e1-london-club-team-guest-val-enfys-26-11-26/" }, { platform: "soundcloud", href: "https://soundcloud.com/blooplondon/johnny-fiore-powered-by-e1-w-e1-london-club-team-and-guest-val-enfys-261126" }] },
   { month: "2026-11", title: "Rebel Rebel x E1", venue: "E1, London", primary: { platform: "youtube", href: "https://www.youtube.com/watch?v=0mlQV31Q_mc" }, secondary: [{ platform: "ra", href: "https://ra.co/events/2533099" }, { platform: "soundcloud", href: "https://soundcloud.com/valenfys/val-enfys-techno-dj-set-e1" }] },
   { month: "2026-10", title: "Fragment: Open Decks", venue: "The Glove That Fits, London", primary: { platform: "soundcloud", href: "https://soundcloud.com/valenfys/fragment-open-decks" }, secondary: [{ platform: "ra", href: "https://ra.co/events/2500782" }] },

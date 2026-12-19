@@ -1,8 +1,8 @@
 import type { IconType } from "react-icons";
-import { FaGithub, FaInstagram, FaLinkedinIn, FaRadio, FaSoundcloud, FaYoutube } from "react-icons/fa6";
+import { FaInstagram, FaLinkedinIn, FaRadio, FaSoundcloud, FaTiktok, FaYoutube } from "react-icons/fa6";
 import RaIcon from "@/components/RaIcon";
 
-export type Platform = "instagram" | "soundcloud" | "youtube" | "ra" | "bloop" | "github" | "linkedin";
+export type Platform = "instagram" | "soundcloud" | "youtube" | "ra" | "bloop" | "tiktok" | "linkedin";
 
 const icons: Record<Platform, IconType> = {
   instagram: FaInstagram,
@@ -10,7 +10,7 @@ const icons: Record<Platform, IconType> = {
   youtube: FaYoutube,
   ra: RaIcon,
   bloop: FaRadio,
-  github: FaGithub,
+  tiktok: FaTiktok,
   linkedin: FaLinkedinIn,
 };
 
